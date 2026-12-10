@@ -1,0 +1,1 @@
+# reg_capsule_bang_update
